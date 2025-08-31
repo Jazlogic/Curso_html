@@ -1,5 +1,12 @@
 # 🎯 Junior Level 1: Fundamentos Básicos de HTML
 
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Inicio del Curso](../README.md)  
+**Siguiente →**: [Junior Level 2: Elementos Semánticos](../junior_2/README.md)
+
+---
+
 ## 📚 Descripción
 
 En este nivel aprenderás los conceptos más fundamentales de HTML: estructura básica, elementos principales, encabezados, párrafos, enlaces e imágenes.

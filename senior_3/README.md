@@ -1,4 +1,11 @@
-# Senior Level 3: PWA y Tecnologías Emergentes
+# 🏆 Senior Level 3: PWA y Tecnologías Emergentes
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Senior Level 2: Performance](../senior_2/README.md)  
+**Siguiente →**: [Senior Level 4: Arquitectura Web](../senior_4/README.md)
+
+---
 
 ## Descripción del Módulo
 

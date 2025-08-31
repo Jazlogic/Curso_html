@@ -1,4 +1,11 @@
-# Mid Level 2: Accesibilidad Avanzada y SEO
+# 🚀 Mid Level 2: Accesibilidad y SEO
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Mid Level 1: HTML Avanzado](../midLevel_1/README.md)  
+**Siguiente →**: [Mid Level 3: Integración CSS/JS](../midLevel_3/README.md)
+
+---
 
 ## Descripción del Módulo
 

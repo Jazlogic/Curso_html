@@ -1,4 +1,11 @@
-# Senior Level 1: Patrones de Diseño Web y Componentes
+# 🏆 Senior Level 1: Patrones de Diseño Web y Componentes
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Mid Level 3: Integración CSS/JS](../midLevel_3/README.md)  
+**Siguiente →**: [Senior Level 2: Performance](../senior_2/README.md)
+
+---
 
 ## Descripción del Módulo
 

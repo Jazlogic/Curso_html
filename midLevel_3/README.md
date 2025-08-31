@@ -1,4 +1,11 @@
-# Mid Level 3: Integración con CSS y JavaScript
+# 🚀 Mid Level 3: Integración con CSS y JavaScript
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Mid Level 2: Accesibilidad y SEO](../midLevel_2/README.md)  
+**Siguiente →**: [Senior Level 1: Patrones de Diseño](../senior_1/README.md)
+
+---
 
 ## Descripción del Módulo
 

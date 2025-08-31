@@ -1,4 +1,11 @@
-# 🎯 Junior Level 3: Formularios y Multimedia
+# 🌱 Junior Level 3: Formularios y Multimedia
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Junior Level 2: Elementos Semánticos](../junior_2/README.md)  
+**Siguiente →**: [Mid Level 1: HTML Avanzado](../midLevel_1/README.md)
+
+---
 
 ## 📚 Descripción
 

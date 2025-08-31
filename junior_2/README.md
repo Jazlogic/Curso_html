@@ -1,3 +1,12 @@
+# 🌱 Junior Level 2: Elementos Semánticos y Estructuras
+
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Junior Level 1: Fundamentos Básicos](../junior_1/README.md)  
+**Siguiente →**: [Junior Level 3: Formularios y Multimedia](../junior_3/README.md)
+
+---
+
 # 🎯 Junior Level 2: Elementos Semánticos y Estructuras Avanzadas
 
 ## 📚 Descripción

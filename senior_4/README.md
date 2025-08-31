@@ -1,5 +1,12 @@
 # Senior Level 4: Arquitectura de Aplicaciones Web
 
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Senior Level 3: PWA y Tecnologías](../senior_3/README.md)  
+**Siguiente →**: [Final del Curso](../README.md)
+
+---
+
 ## Descripción del Módulo
 
 En este módulo aprenderás a diseñar y implementar arquitecturas de aplicaciones web escalables y mantenibles. Dominarás patrones arquitectónicos avanzados, testing automatizado, deployment y CI/CD, seguridad web, y optimización para producción.

@@ -1,5 +1,12 @@
 # 🚀 Mid Level 1: HTML Avanzado y APIs del Navegador
 
+## 🧭 Navegación del Curso
+
+**← Anterior**: [Junior Level 3: Formularios y Multimedia](../junior_3/README.md)  
+**Siguiente →**: [Mid Level 2: Accesibilidad y SEO](../midLevel_2/README.md)
+
+---
+
 ## 📚 Descripción
 
 En este nivel aprenderás sobre elementos HTML avanzados, APIs del navegador modernas y mejores prácticas para crear aplicaciones web interactivas y de alto rendimiento.
